@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181818">
+  <meta name="description" content="1077BET — cassino online, slots, cassino ao vivo e apostas esportivas.">
+  <title>1077BET — Cassino e Apostas</title>
+  <link rel="icon" href="assets/img/logo-1077bet.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/config.js" defer></script>
+  <script src="assets/assets.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c.7-4.5 3.4-7 8-7s7.3 2.5 8 7"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8v10h-6v-6H9v6H3z"/></symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="17" rx="2" transform="rotate(10 13.5 11.5)"/><path d="m7 7-3 .5a2 2 0 0 0-1.7 2.3l2 11a2 2 0 0 0 2.3 1.7l7.4-1.3"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m12 8 3 2.2-1.2 3.6h-3.6L9 10.2zM12 3v5M4.5 9l4.5 1.2M7 20l3.2-6.2M17 20l-3.2-6.2M19.5 9 15 10.2"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m5 15 7-7 7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path d="M13 22c4 0 7-3 7-7 0-5-4-8-6-12 0 5-3 6-4 8-1-1-1-2-1-4-3 3-5 5-5 9 0 4 3 6 7 6 2 0 3-1 4-2-2 0-3-1-3-3 0-2 2-3 3-5 1 2 2 3 2 5 0 3-2 5-4 5z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5c0 4-1.8 6-4 6s-4-2-4-6zM12 15v5M8 21h8M8 6H4v2c0 3 2 4 5 4M16 6h4v2c0 3-2 4-5 4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20 8c0 6-8 12-8 12S4 14 4 8a4 4 0 0 1 7-2.6L12 6.5l1-1.1A4 4 0 0 1 20 8z"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><path d="M3 9h18v12H3zM2 5h20v4H2zM12 5v16M12 5H8.5A2.5 2.5 0 1 1 11 2.5zM12 5h3.5A2.5 2.5 0 1 0 13 2.5z"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.7 2.2c-1.2.7-1.2 1.3-1.2 2.3M12 17h.01"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m8 12 2.5 2.5L16 9"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="icon-button menu-trigger" id="openMenu" aria-label="Abrir menu" aria-controls="sidebar" aria-expanded="false">
+        <svg><use href="#i-menu"/></svg>
+      </button>
+      <a class="brand" data-route="home" href="/" aria-label="1077BET — início">
+        <img src="assets/img/logo-1077bet.svg" alt="1077BET">
+      </a>
+      <nav class="top-links" aria-label="Navegação principal">
+        <a data-route="live" href="/hall/">Cassino ao vivo</a>
+        <a data-route="slots" href="/hall/">Jogos slot</a>
+        <a data-route="sports" href="/">Esportes</a>
+      </nav>
+      <div class="top-actions">
+        <button class="icon-button search-trigger" aria-label="Pesquisar jogos">
+          <svg><use href="#i-search"/></svg>
+        </button>
+        <a class="button button-ghost login-link" data-route="login" href="/">Entrar</a>
+        <a class="button button-primary register-link" data-route="register" href="/">Cadastre-se</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+  <div class="page-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Menu lateral">
+      <div class="sidebar-mobile-head">
+        <img src="assets/img/logo-1077bet.svg" alt="1077BET">
+        <button class="icon-button" id="closeMenu" aria-label="Fechar menu"><svg><use href="#i-close"/></svg></button>
+      </div>
+      <div class="side-shortcuts" id="sideShortcuts"></div>
+      <nav class="side-nav">
+        <section class="side-group">
+          <div class="side-heading"><h2>Cassino</h2><a data-route="casino" href="/hall/">Ver todos</a></div>
+          <a data-route="live" href="/hall/"><svg><use href="#i-cards"/></svg>Cassino ao vivo</a>
+          <a data-route="slots" href="/hall/"><svg><use href="#i-star"/></svg>Jogos slot</a>
+          <a data-route="crash" href="/hall/"><svg><use href="#i-bolt"/></svg>Jogos crash</a>
+          <a data-route="favorites" href="/hall/"><svg><use href="#i-heart"/></svg>Favoritos</a>
+          <a data-route="recent" href="/hall/"><svg><use href="#i-clock"/></svg>Recentes</a>
+          <a data-route="pgsoft" href="/hall/"><svg><use href="#i-cards"/></svg>PG Soft</a>
+          <a data-route="bonus" href="/"><svg><use href="#i-gift"/></svg>Jogar com bônus</a>
+        </section>
+        <section class="side-group">
+          <div class="side-heading"><h2>Esportes</h2><a data-route="sports" href="/">Ver todos</a></div>
+          <a data-route="sports" href="/"><svg><use href="#i-ball"/></svg>Brasileirão Série A</a>
+          <a data-route="sports" href="/"><svg><use href="#i-ball"/></svg>Premier League</a>
+          <a data-route="sports" href="/"><svg><use href="#i-ball"/></svg>Bundesliga</a>
+          <a data-route="sports" href="/"><svg><use href="#i-ball"/></svg>La Liga</a>
+          <a data-route="sports" href="/"><svg><use href="#i-ball"/></svg>Brasileirão Série B</a>
+        </section>
+        <section class="side-group">
+          <div class="side-heading"><h2>Promoções</h2></div>
+          <a data-route="promotions" href="/"><svg><use href="#i-gift"/></svg>Promoções</a>
+          <a data-route="spins" href="/"><svg><use href="#i-star"/></svg>Giros grátis</a>
+          <a data-route="bonus" href="/"><svg><use href="#i-gift"/></svg>Bônus</a>
+          <a data-route="vip" href="/"><svg><use href="#i-trophy"/></svg>Clube VIP</a>
+        </section>
+        <section class="side-group">
+          <div class="side-heading"><h2>Mais jogados</h2></div>
+          <a data-route="casino" href="/hall/">Mines</a>
+          <a data-route="casino" href="/hall/">Aviator</a>
+          <a data-route="casino" href="/hall/">Fortune Tiger</a>
+          <a data-route="casino" href="/hall/">Spaceman</a>
+        </section>
+        <section class="side-group side-help">
+          <a data-route="support" href="/"><svg><use href="#i-help"/></svg>Central de ajuda</a>
+          <a data-route="support" href="/"><svg><use href="#i-user"/></svg>Contato</a>
+        </section>
+      </nav>
+    </aside>
+
+    <main class="content" id="conteudo">
+      <h1 class="sr-only">1077BET — Cassino online e apostas esportivas</h1>
+      <nav class="category-strip" id="categoryStrip" aria-label="Categorias em destaque"></nav>
+
+      <section class="hero" aria-label="Promoções em destaque">
+        <button class="carousel-arrow hero-prev" aria-label="Banner anterior"><svg><use href="#i-chevron"/></svg></button>
+        <div class="hero-viewport">
+          <div class="hero-track">
+            <article class="hero-slide hero-levels">
+              <img class="hero-art" src="assets/img/hero-tiger.jpg" alt="" aria-hidden="true">
+              <div class="hero-copy">
+                <span class="eyebrow">Clube 1077</span>
+                <h2>Recompensas<br>em outro nível</h2>
+                <p>Vantagens para quem joga com a gente.</p>
+                <a class="hero-button" data-route="vip" href="/">Conhecer o clube</a>
+              </div>
+            </article>
+            <article class="hero-slide hero-tournament">
+              <img class="hero-art" src="assets/img/hero-tiger.jpg" alt="" aria-hidden="true">
+              <div class="hero-copy">
+                <span class="eyebrow">Torneios</span>
+                <h2>Dispute.<br>Ganhe. Repita.</h2>
+                <p>Confira as competições e os prêmios disponíveis.</p>
+                <a class="hero-button" data-route="promotions" href="/">Conferir</a>
+              </div>
+            </article>
+            <article class="hero-slide hero-cashback">
+              <img class="hero-art" src="assets/img/hero-tiger.jpg" alt="" aria-hidden="true">
+              <div class="hero-copy">
+                <span class="eyebrow">Cashback</span>
+                <h2>Mais chances<br>para jogar</h2>
+                <p>Veja as ofertas ativas na área de promoções.</p>
+                <a class="hero-button" data-route="promotions" href="/">Ver ofertas</a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <button class="carousel-arrow hero-next" aria-label="Próximo banner"><svg><use href="#i-chevron"/></svg></button>
+        <div class="hero-dots" aria-label="Selecionar banner"></div>
+      </section>
+
+      <section class="section-block recommended-section" aria-labelledby="recommendedTitle">
+        <div class="section-title"><h2 id="recommendedTitle"><svg><use href="#i-star"/></svg>Recomendados</h2></div>
+        <div class="recommended-grid" id="recommendedGrid"></div>
+      </section>
+
+      <section class="section-block paying-section" aria-labelledby="payingTitle">
+        <div class="section-title">
+          <h2 id="payingTitle"><svg><use href="#i-fire"/></svg>Pagando muito hoje</h2>
+          <div class="section-actions">
+            <button class="rail-arrow" data-rail="payingRail" data-direction="-1" aria-label="Rolar para a esquerda"><svg><use href="#i-chevron"/></svg></button>
+            <button class="rail-arrow" data-rail="payingRail" data-direction="1" aria-label="Rolar para a direita"><svg><use href="#i-chevron"/></svg></button>
+            <a class="pill-button" data-route="casino" href="/hall/">Ver todos</a>
+          </div>
+        </div>
+        <div class="game-rail" id="payingRail"></div>
+      </section>
+
+      <section class="section-block sports-section" aria-labelledby="sportsTitle">
+        <div class="section-title">
+          <h2 id="sportsTitle"><svg><use href="#i-ball"/></svg>Jogos em destaque</h2>
+          <a class="pill-button" data-route="sports" href="/">Ver esportes</a>
+        </div>
+        <div class="sports-grid" id="sportsGrid"></div>
+      </section>
+
+      <section class="section-block most-played-section" aria-labelledby="mostPlayedTitle">
+        <div class="section-title">
+          <h2 id="mostPlayedTitle"><svg><use href="#i-fire"/></svg>Mais jogados</h2>
+          <a class="pill-button" data-route="casino" href="/hall/">Ver todos</a>
+        </div>
+        <div class="game-grid" id="gameGrid"></div>
+      </section>
+
+      <section class="section-block recent-section" aria-labelledby="recentBetsTitle">
+        <div class="section-title"><h2 id="recentBetsTitle"><span class="live-dot"></span>Apostas recentes</h2><span class="demo-label">Demonstração</span></div>
+        <div class="bet-columns">
+          <article class="bet-panel">
+            <div class="bet-panel-title"><h3><svg><use href="#i-bolt"/></svg>Últimas apostas</h3></div>
+            <div id="latestBets"></div>
+          </article>
+          <article class="bet-panel">
+            <div class="bet-panel-title">
+              <h3><svg><use href="#i-trophy"/></svg>Maiores ganhos</h3>
+              <div class="bet-tabs" role="group" aria-label="Período">
+                <button class="active" data-period="today" aria-pressed="true">Hoje</button>
+                <button data-period="week" aria-pressed="false">Semana</button>
+              </div>
+            </div>
+            <div id="topBets"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section" aria-labelledby="aboutTitle">
+        <h2 id="aboutTitle">Sobre a 1077BET</h2>
+        <p>A 1077BET reúne slots, cassino ao vivo, crash games e apostas esportivas em uma plataforma com pagamentos via PIX. Consulte as regras de cada jogo e promoção. Proibido para menores de 18 anos. Jogue com responsabilidade.</p>
+        <h2 class="faq-title">Perguntas frequentes</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3><button aria-expanded="false">Como depositar na 1077BET?<svg><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-answer" hidden><p>Entre na sua conta, abra a área de depósito, escolha PIX e siga as instruções exibidas na plataforma.</p></div>
+          </article>
+          <article class="faq-item">
+            <h3><button aria-expanded="false">Como sacar na 1077BET?<svg><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-answer" hidden><p>Acesse a área de saque em sua conta e informe os dados solicitados. Limites e validações seguem as regras vigentes da plataforma.</p></div>
+          </article>
+          <article class="faq-item">
+            <h3><button aria-expanded="false">Quais jogos estão disponíveis?<svg><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-answer" hidden><p>O catálogo inclui slots, jogos crash e mesas ao vivo. A disponibilidade varia conforme o provedor e a conta do jogador.</p></div>
+          </article>
+          <article class="faq-item">
+            <h3><button aria-expanded="false">A 1077BET tem apostas esportivas?<svg><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-answer" hidden><p>A área de esportes concentra as modalidades e mercados disponíveis na plataforma.</p></div>
+          </article>
+          <article class="faq-item">
+            <h3><button aria-expanded="false">Qual a idade mínima para jogar?<svg><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-answer" hidden><p>A participação é permitida apenas para maiores de 18 anos. Estabeleça limites e jogue com responsabilidade.</p></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <section class="footer-features" aria-label="Serviços">
+        <article><span class="feature-icon"><svg><use href="#i-bolt"/></svg></span><div><h2>PIX na hora</h2><p>Depósitos e saques via PIX, 24 horas por dia.</p><a data-route="deposit" href="/">Depositar <span>→</span></a></div></article>
+        <article><span class="feature-icon"><svg><use href="#i-help"/></svg></span><div><h2>Atendimento</h2><p>Tire suas dúvidas com o nosso suporte.</p><a data-route="support" href="/">Falar com o suporte <span>→</span></a></div></article>
+        <article><span class="feature-icon"><svg><use href="#i-shield"/></svg></span><div><h2>Jogo responsável</h2><p>Proibido para menores de 18 anos. Jogue com moderação.</p><a data-route="responsible" href="/">Saiba mais <span>→</span></a></div></article>
+      </section>
+      <div class="footer-links">
+        <div class="footer-brand">
+          <img src="assets/img/logo-1077bet.svg" alt="1077BET">
+          <p>Cassino online, slots, cassino ao vivo e apostas esportivas. Depósitos e saques via PIX na 1077BET. Jogue com responsabilidade.</p>
+          <button class="language-button" aria-label="Português do Brasil"><svg><use href="#i-globe"/></svg></button>
+        </div>
+        <nav aria-label="Links do cassino"><h2>Cassino</h2><a data-route="casino" href="/hall/">Todos os jogos</a><a data-route="slots" href="/hall/">Slots</a><a data-route="live" href="/hall/">Cassino ao vivo</a><a data-route="crash" href="/hall/">Crash games</a><a data-route="casino" href="/hall/">Pagando muito</a><a data-route="providers" href="/hall/">Provedores</a><a data-route="sports" href="/">Apostas esportivas</a></nav>
+        <nav aria-label="Links de recompensas"><h2>Recompensas</h2><a data-route="promotions" href="/">Promoções</a><a data-route="vip" href="/">Clube VIP</a><a data-route="shop" href="/">Loja</a><a data-route="cashback" href="/">Cashback</a><a data-route="spins" href="/">Giros grátis</a><a data-route="promotions" href="/">Roleta de prêmios</a></nav>
+        <nav aria-label="Links da conta"><h2>Sua conta</h2><a data-route="login" href="/">Entrar</a><a data-route="register" href="/">Criar conta</a><a data-route="deposit" href="/">Depositar</a><a data-route="login" href="/">Recuperar senha</a></nav>
+        <nav aria-label="Links de ajuda"><h2>Ajuda</h2><a data-route="support" href="/">Central de ajuda</a><a data-route="support" href="/">Falar com o suporte</a><a data-route="responsible" href="/">Jogo responsável</a></nav>
+      </div>
+      <section class="providers-section" aria-labelledby="providersTitle">
+        <div><h2 id="providersTitle">Provedores</h2><a data-route="providers" href="/hall/">Ver todos →</a></div>
+        <div class="provider-list"><a href="/hall/" data-route="pgsoft">PG Soft</a><a href="/hall/" data-route="providers">Pragmatic Play</a><a href="/hall/" data-route="providers">TaDa Gaming</a><a href="/hall/" data-route="providers">Hacksaw</a><a href="/hall/" data-route="providers">Popok Gaming</a><a href="/hall/" data-route="providers">Evolution</a><a href="/hall/" data-route="providers">Pragmatic Play Live</a><a href="/hall/" data-route="providers">Red Tiger</a><a href="/hall/" data-route="providers">Platipus</a><a href="/hall/" data-route="providers">RubyPlay</a><a href="/hall/" data-route="providers">Playson</a></div>
+      </section>
+      <div class="footer-bottom"><span>© 2026 1077BET. Todos os direitos reservados.</span><strong>18+</strong><span>Jogue com responsabilidade.</span></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo"><svg><use href="#i-up"/></svg>Voltar ao topo</button>
+
+  <nav class="mobile-nav" aria-label="Navegação inferior">
+    <a class="active" data-route="home" href="/"><svg><use href="#i-home"/></svg><span>Início</span></a>
+    <a data-route="casino" href="/hall/"><svg><use href="#i-cards"/></svg><span>Cassino</span></a>
+    <a class="account-nav" data-route="login" href="/"><span class="account-circle"><svg><use href="#i-user"/></svg></span><span>Conta</span></a>
+    <a data-route="sports" href="/"><svg><use href="#i-ball"/></svg><span>Esportes</span></a>
+    <button id="mobileMenuButton" aria-label="Abrir menu"><svg><use href="#i-menu"/></svg><span>Menu</span></button>
+  </nav>
+
+  <dialog class="search-dialog" id="searchDialog" aria-labelledby="searchTitle">
+    <div class="search-head"><h2 id="searchTitle">Buscar jogos</h2><button class="icon-button" id="closeSearch" aria-label="Fechar busca"><svg><use href="#i-close"/></svg></button></div>
+    <label class="search-field"><svg><use href="#i-search"/></svg><input id="searchInput" type="search" placeholder="Digite o nome do jogo" autocomplete="off"></label>
+    <p class="search-hint" id="searchHint">Digite pelo menos 2 letras para pesquisar.</p>
+    <div class="search-results" id="searchResults"></div>
+  </dialog>
+</body>
+</html>
